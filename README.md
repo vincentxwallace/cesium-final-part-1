@@ -47,7 +47,9 @@ python -m http.server 8000
 Open http://localhost:8000/final-part-1.html. Use the upper-left panel to add spacecraft, adjust simulation and communication parameters, and control the camera. Select a spacecraft to view its orbital and communication information.
 
 ## Application Demonstration
-[Insert public demonstration URL if hosted. Otherwise, provide the working application and local usage instructions above.]
+A working demonstration of the Interactive Satellite Contact Planner is publicly available through GitHub Pages and can be accessed using the following link:
+
+[Interactive Satellite Contact Planner](https://vincentxwallace.github.io/cesium-final-part-1/final-part-1.html)
 
 ## Supporting Visuals
 
